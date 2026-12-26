@@ -1,0 +1,12 @@
+notebook
+ipython
+numpy
+pandas
+scipy
+librosa
+soundfile
+noisereduce
+scikit-learn
+xgboost
+matplotlib
+seaborn
